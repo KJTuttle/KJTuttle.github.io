@@ -23,3 +23,7 @@ I am a 7th year graduate student at the University of Arkansas. I will have earn
 - Computational visualization
 
 <div style="clear: both;"></div>
+
+## Outside of Math
+
+When I'm not in the classroom or working on research, I love to lift weights, spend time with my family, and play games. I'm also an avid reader, and I'm currently working through Brandon Sanderson's *The Stormlight Archive*.
