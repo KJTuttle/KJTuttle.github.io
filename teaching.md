@@ -9,12 +9,18 @@ I aim to make abstract concepts tangible through visualization and computation.
 
 [Read my full teaching statement (PDF)](/assets/statements/Kevin_Tuttle_Teaching_Statement.pdf)
 
+## In the news
+I was interviewed for an *Arkansas Traveler* article on ADHD Awareness Month at the University of Arkansas, speaking about supporting students with accommodations in my courses.
+
+- Sahara Pullen, ["University of Arkansas observes ADHD Awareness Month,"](https://www.uatrav.com/lifestyles/uofa-adhd-awareness-month/article_c9855b68-be3b-47b5-9e78-dd6f18996904.html) *The Arkansas Traveler*, November 4, 2026.
+
 ## Courses taught
 - **Finite Mathematics** — Finite Mathematics is a 2000 level applied algebra course offered to Business Majors at the University of Arkansas. Topics include Linear Optimization, Normal and Binomial Distributions, the Mathematics of Finance, and Game Theory. [Syllabus](/assets/syllabi/math-20503-finite-syllabus-fall-2026-2.pdf).
 - **Calculus 2** — Calculus of Integration and Series. Topics include volumes of revolution, polar coordinates, and sequences/series. [Syllabus](/assets/syllabi/Calculus%20II%20Syllabus%20Summer%202026.pdf).
 - **Survey of Calculus** — Business Calculus starting with limits and derivation, moving through optimization (in 2 and 3 dimensions), and ending with integration. [Syllabus](/assets/syllabi/MATH%2022003%20Course%20Syllabus%20Spring%202026%20MWF.pdf).
 - **College Algebra** — A freshman algebra course going through function families, the graphs of such, and common algebraic manipulations.
 - **Calculus 1 Recitation Instructor** — Leader of a Calculus 1 recitation lab meeting twice a week, helping students firm up the concepts they learned in their MWF lecture.
+
 ## Teaching History
 - **Fall 2026** — Finite Mathematics Section 006; 90 students.
 - **Summer 2026** — Calculus 2 (8 week) Section 001; 20 students.
