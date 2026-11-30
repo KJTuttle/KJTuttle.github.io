@@ -33,7 +33,7 @@ One motivation comes from corks: a cork twist on a 4-manifold can descend to a m
 <div style="clear: both;"></div>
 
 ## Recent talk
-I presented this work at the AMS Fall Eastern Sectional Meeting (October 3, 2026). The talk is based on R. Avdek's *Contact surgery and supporting open books* (Algebr. Geom. Topol. 13, 2013) and E. Stenhede's [*An algorithm to Legendrian realize a curve on a ribbon surface*](https://arxiv.org/abs/2604.08010) (2026), and covers:
+I presented this work at the AMS Fall Eastern Sectional Meeting (October 3, 2026). This work further develops methods from R. Avdek's *Contact surgery and supporting open books* (Algebr. Geom. Topol. 13, 2013) and E. Stenhede's [*An algorithm to Legendrian realize a curve on a ribbon surface*](https://arxiv.org/abs/2604.08010) (2026). The talk covered:
 
 - open books and the Giroux Correspondence;
 - contact cell decompositions and ribbons;
