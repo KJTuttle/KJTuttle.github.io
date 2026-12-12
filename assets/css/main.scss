@@ -1,0 +1,98 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@charset "utf-8";
+
+/* Moonrise: "Cosmic Artistry" with its soft gradients.
+   Header band fades from charcoal to space blue; titles fade the same way. */
+$co-night: #212a31;
+$co-slate: #2e3944;
+$co-space: #124e66;
+$co-dust: #748d92;
+$co-moon: #d3d9d4;
+$co-page: #f4f6f5;
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+
+$background-color: $co-page;
+$text-color: $co-night;
+$muted-text-color: #4a5a63;
+$border-color: #dde2df;
+$primary-color: $co-space;
+$link-color: $co-space;
+$link-color-hover: $co-night;
+$link-color-visited: $co-space;
+$masthead-link-color: $co-space;
+$masthead-link-color-hover: $co-night;
+$navicon-link-color-hover: #e4e9e6;
+$footer-background-color: $co-moon;
+
+@import "minimal-mistakes"; // main partials
+
+.masthead {
+  background: linear-gradient(90deg, $co-night 0%, $co-slate 45%, $co-space 100%);
+  border-bottom: none;
+}
+
+.masthead .greedy-nav {
+  background: transparent;
+
+  a.site-title { color: #fff; }
+
+  .visible-links a {
+    color: $co-moon;
+    &:hover { color: #fff; }
+    &:before { background: $co-moon; }
+  }
+
+  button { background: transparent; }
+
+  .navicon, .navicon:before, .navicon:after { background: #fff; }
+  .close .navicon { background: transparent; }
+  .hidden-links a { color: $co-space; }
+}
+
+/* Soft gradient text on titles and section headings */
+.page__title,
+.page__content h2 {
+  background: linear-gradient(90deg, $co-night, $co-space);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: $co-slate; /* fallback where gradient text is not supported */
+}
+
+.page__content {
+  h2 {
+    display: inline-block;
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+  h2::after {
+    content: "";
+    display: block;
+    height: 2px;
+    margin-top: 0.2em;
+    background: linear-gradient(90deg, $co-space, rgba(116, 141, 146, 0));
+  }
+  h3 { color: $co-space; }
+}
+
+.author__name { color: $co-slate; }
+.author__avatar img { border-color: $co-space; }
+
+.nav__list .nav__items a {
+  color: $co-night;
+  &:hover { color: $co-space; }
+}
+
+figcaption {
+  border-left: 2px solid $co-dust;
+  padding-left: 0.5em;
+}
+
+.page__footer {
+  border-top: 3px solid transparent;
+  border-image: linear-gradient(90deg, $co-night, $co-space) 1;
+}
