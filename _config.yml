@@ -13,11 +13,12 @@ minimal_mistakes_skin: default
 # Plugins supported by GitHub Pages
 plugins:
   - jekyll-include-cache
+  - jekyll-feed
 
 # Author profile (sidebar)
 author:
   name: "Kevin Tuttle"
-  avatar: "/assets/images/Kevin Tuttle Academic Headshot.PNG"
+  avatar: "/assets/images/kevin-tuttle-headshot.jpg"
   bio: "Research in topology, knot theory, and geometric visualization."
   location: "Fayetteville, AR"
   links:
