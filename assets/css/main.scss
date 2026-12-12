@@ -77,6 +77,11 @@ $footer-background-color: $co-moon;
     background: linear-gradient(90deg, $co-space, rgba(116, 141, 146, 0));
   }
   h3 { color: $co-space; }
+
+  /* The theme hides each heading's link icon with opacity alone, but gradient
+     text paints through it, so hide it fully until the heading is hovered. */
+  h2 .header-link { visibility: hidden; }
+  h2:hover .header-link { visibility: visible; }
 }
 
 .author__name { color: $co-slate; }
