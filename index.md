@@ -2,8 +2,6 @@
 layout: single
 title: "Kevin Tuttle"
 author_profile: true
-sidebar:
-  nav: "main"
 ---
 
 <figure class="align-right" style="width: 250px">
