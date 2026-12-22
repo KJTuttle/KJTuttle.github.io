@@ -4,7 +4,14 @@ title: "Projects"
 permalink: /projects/
 ---
 
-- **Legendrian Contact Homology in Subcritical Weinstein 4-Manifolds** — [Legendrian Contact Homology](https://etnyre.math.gatech.edu/preprints/papers/LCHsurvey.pdf) is an important topological invariant of a Knot in R^3. Ng generalized this invariant to be computable for knots in connect sums of S^1xS^2. This code therefore computationally generalizes Avdek's code computing LCH in R^3, to code computing LCH in connect sums of S^1xS^2 [GitHub repo](https://github.com/KJTuttle/legendrian_links).
+- **Legendrian Contact Homology in Subcritical Weinstein 4-Manifolds** — [Legendrian contact homology](https://etnyre.math.gatech.edu/preprints/papers/LCHsurvey.pdf) (LCH) is an invariant of Legendrian knots and links. [Ekholm and Ng](https://arxiv.org/abs/1307.8436) extended its combinatorial computation from R^3 to connected sums of S^1xS^2. This code carries out that computation, building on Russell Avdek's code for links in R^3. Give it a link and it draws the diagram and computes LCH and related invariants.
+
+  - **[Run it in your browser](https://kjtuttle.github.io/legendrian_links/):** nothing to install.
+  - **[How to use it](https://github.com/KJTuttle/legendrian_links#web-interface):** choosing a link, what to compute, and reading the results.
+  - **[Get the code](https://github.com/KJTuttle/legendrian_links#quick-start):** install it from GitHub, best for larger links.
+
+  The browser version is much slower than the installed code: longer computations take up to about 3 times as long. The first visit downloads about 28 MB. It has no time or memory limits, so large links may run out of memory (press Stop to end a computation). It also does not save results between visits or include the command line tools.
+
 <p align="center">
   <img src="/assets/images/projects/LCH/Legendrian Contact Homology Code Computation Example.png" width="500" alt="Sample output of the Legendrian contact homology code: a red Lagrangian resolution diagram of a plat with labeled crossings, followed by tables of the knot's classical invariants, chord labels, and the LCH generators with their gradings and differentials.">
 </p>
