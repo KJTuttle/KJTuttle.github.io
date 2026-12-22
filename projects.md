@@ -5,6 +5,15 @@ permalink: /projects/
 ---
 
 - **Legendrian Contact Homology in Subcritical Weinstein 4-Manifolds** — [Legendrian Contact Homology](https://etnyre.math.gatech.edu/preprints/papers/LCHsurvey.pdf) is an important topological invariant of a Knot in R^3. Ng generalized this invariant to be computable for knots in connect sums of S^1xS^2. This code therefore computationally generalizes Avdek's code computing LCH in R^3, to code computing LCH in connect sums of S^1xS^2 [GitHub repo](https://github.com/KJTuttle/legendrian_links).
+
+  **[Run the code in your browser](https://kjtuttle.github.io/legendrian_links/)**, with nothing to install. The browser version is much slower than the installed code:
+
+  - **Speed:** longer computations take up to about 3 times as long, and large links may run out of memory, especially on a phone.
+  - **Download:** about 28 MB on the first visit, then a few seconds for Python to start.
+  - **What it lacks:** automatic time and memory limits (press Stop to end a computation), results saved between visits, and the command line tools.
+
+  For larger links, install the code from the GitHub repo.
+
 <p align="center">
   <img src="/assets/images/projects/LCH/Legendrian Contact Homology Code Computation Example.png" width="500" alt="Sample output of the Legendrian contact homology code: a red Lagrangian resolution diagram of a plat with labeled crossings, followed by tables of the knot's classical invariants, chord labels, and the LCH generators with their gradings and differentials.">
 </p>
