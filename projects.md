@@ -1,13 +1,11 @@
 ---
 layout: single
-title: "Projects"
+title: "Legendrian Links Code"
 permalink: /projects/
 toc: true
 toc_label: "On this page"
 toc_sticky: true
 ---
-
-## Legendrian Links
 
 A Legendrian knot is a knot in space that stays tangent to a field of planes, called a contact structure. One type of knot can have many different Legendrian versions, and it is often hard to see whether two of them are the same.
 
@@ -21,7 +19,7 @@ The browser version downloads about 28 MB on the first visit, and longer computa
 
 The pictures below show what the program can do. Where there is a live page, clicking the picture opens it, and you can go through the steps yourself.
 
-### The web app
+## The web app
 
 Pick a link from the list, type it in, or draw it. The program draws the diagram and lists its invariants. Here it is the trefoil, with one of the disks that LCH counts shaded in the drawing.
 
@@ -39,7 +37,7 @@ It also compares two links. These are Chekanov's two knots, a famous pair: they 
 
 **Try it:** [the trefoil](https://kjtuttle.github.io/legendrian_links/#/?n_strands=4&amp;crossings=1,1,1&amp;lch_signs=True) · [Chekanov's two knots](https://kjtuttle.github.io/legendrian_links/#/compare?a=n_strands=6%26crossings=1,2,0,2,0,1,3,4,2,3,3,1&amp;b=n_strands=4%26crossings=1,2,0,2,0,1,1,0,2,2,1) · [draw your own](https://kjtuttle.github.io/legendrian_links/#/editor)
 
-### Moves between Legendrian knots
+## Moves between Legendrian knots
 
 One way to show that two Legendrian knots are the same is to turn one into the other by small moves that never change the knot. Here the program found 33 moves from a knot of type 9₄₂ to the same knot with its direction reversed. In this step, two columns of the grid change places.
 
@@ -55,7 +53,7 @@ One way to show that two Legendrian knots are the same is to turn one into the o
 
 **[Open the live page](https://kjtuttle.github.io/legendrian_links/in_action/grid_moves.html)** to go through the moves one by one or play them like a film.
 
-### Two knots that differ
+## Two knots that differ
 
 Some different knots look the same to many invariants. This knot of type 9₄₂ and its Legendrian mirror have the same classical invariants and the same ruling polynomials. The program uses moves to bring each one to a simpler grid, where a theorem of Dynnikov and Shastin tells them apart.
 
@@ -66,7 +64,7 @@ Some different knots look the same to many invariants. This knot of type 9₄₂
 
 **[Open the live page](https://kjtuttle.github.io/legendrian_links/in_action/different_knots.html)** to follow all 89 steps.
 
-### Moves between transverse knots
+## Moves between transverse knots
 
 Transverse knots are close relatives of Legendrian knots, and they can be drawn as braids. Here 46 moves show that two braids give the same transverse knot of type 9₄₄. On the way, the program adds a strand and later takes it away again.
 
@@ -77,7 +75,7 @@ Transverse knots are close relatives of Legendrian knots, and they can be drawn 
 
 **Live pages:** [these 46 moves](https://kjtuttle.github.io/legendrian_links/in_action/braid_moves.html) · [two transverse knots that differ, although they have the same knot type](https://kjtuttle.github.io/legendrian_links/in_action/negative_flype.html) · [a stabilization](https://kjtuttle.github.io/legendrian_links/in_action/stabilization.html)
 
-### Normal rulings
+## Normal rulings
 
 A normal ruling cuts the front of a knot into disks called eyes. Each eye runs from a left cusp to a right cusp. At the circled crossings, the switches, two eyes touch and turn back instead of passing through each other. Counting the rulings gives a polynomial that does not depend on how the knot is drawn.
 
@@ -88,7 +86,7 @@ A normal ruling cuts the front of a knot into disks called eyes. Each eye runs f
 
 **[Open the live page](https://kjtuttle.github.io/legendrian_links/in_action/rulings.html)** to see all five.
 
-### Holomorphic disks
+## Holomorphic disks
 
 LCH is built by counting disks in the diagram of a knot. The program finds them all. These are the ten disks of the trefoil, and eight of them count for LCH.
 
@@ -97,7 +95,7 @@ LCH is built by counting disks in the diagram of a knot. The program finds them 
   <figcaption>All ten disks of the trefoil, with + and − at their corners.</figcaption>
 </figure>
 
-### Linearized homology
+## Linearized homology
 
 Linearized homology boils LCH down to a small polynomial. The dots are the crossings and right cusps of the knot, and the arrows join them. The program cancels one pair of dots after the other until no arrows are left, and what remains is the homology.
 
@@ -108,7 +106,7 @@ Linearized homology boils LCH down to a small polynomial. The dots are the cross
 
 **Live pages:** [m(8₂₁)](https://kjtuttle.github.io/legendrian_links/in_action/homology_m8_21.html) · Chekanov's two knots, [the first](https://kjtuttle.github.io/legendrian_links/in_action/homology_chekanov_1.html) and [the second](https://kjtuttle.github.io/legendrian_links/in_action/homology_chekanov_2.html)
 
-### Spectral sequences
+## Spectral sequences
 
 A spectral sequence computes homology in stages, called pages. The program writes out every page. This example is a sphere bent into the shape of a heart: it starts with four generators, two of them cancel, and the two that are left are the homology of the sphere.
 
@@ -117,7 +115,7 @@ A spectral sequence computes homology in stages, called pages. The program write
   <figcaption>The pages for a heart-shaped sphere.</figcaption>
 </figure>
 
-### 1-handles
+## 1-handles
 
 The program also works in spaces other than ℝ³. In connected sums of S¹×S², a link can run through 1-handles, drawn as pairs of boxes: a strand that enters the box on the right comes out of the box on the left.
 
@@ -126,7 +124,7 @@ The program also works in spaces other than ℝ³. In connected sums of S¹×S²
   <figcaption>Left: the link as you type it in. Right: the diagram that the program computes with, and a disk that ends inside the handle.</figcaption>
 </figure>
 
-### Surgery
+## Surgery
 
 Attaching handles along a link builds new 3- and 4-dimensional spaces. The program estimates two of their invariants, contact homology and symplectic homology, by counting words up to a chosen length. As the length grows, the numbers settle. For the Hopf link the true answer is 2 in every degree, and the table fills up with 2s.
 
@@ -136,13 +134,3 @@ Attaching handles along a link builds new 3- and 4-dimensional spaces. The progr
 </figure>
 
 **More:** [Legendrian Links in Action](https://github.com/KJTuttle/legendrian_links/blob/master/docs/in_action.md) has these pictures with links to how each one works.
-
-## Harmonic Polynomials and their Actions on the Complex Plane
-
-Given two complex analytic polynomials p\[z\] and q\[z\], one can create harmonic polynomial h= p + Conjugate(q). It's interesting to note that these polynomials h do not respect the fundamental theorem of algebra, if p has degree n, and q has degree m, the number of zeros counting multiplicity does not need to add up to max(n,m) (see [Brooks-Lee](https://link.springer.com/content/pdf/10.1007/s40315-024-00572-1.pdf) for more info). During my undergraduate research, I worked on visualizing the behavior of such, and, adapted from previous workbooks plotting zeros, created a Wolfram Notebook that analyzes the behavior of a given harmonic polynomial on the complex plane. [Notebook](/assets/projects/Harmonic_Polynomial_Graphing_and_Transformations.nb)
-
-<p align="center">
-  <a href="/assets/images/projects/Harmonic%20Complex%20Polynomials/Sample_Image_Harmonic_Circles.pdf"><img src="/assets/images/projects/Harmonic%20Complex%20Polynomials/Sample_Image_Harmonic_Circles.png" width="600" alt="Notebook output for a harmonic polynomial: a polar grid of concentric circles and colored rays with the polynomial's zeros marked, and below it the image of those circles and rays under the harmonic map, a symmetric flower of loops."></a>
-</p>
-
-Here is a sample of a harmonic polynomial, its zeros plotted, and the image of concentric circles, and rays from the origin, under the harmonic map.
