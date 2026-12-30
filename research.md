@@ -59,4 +59,14 @@ I hope to mentor undergraduates in research projects, and knot theory is a very 
 Calculating such invariants would give students experience with knot theory, with algebraic ideas like the homology of a chain complex or DGA, and with algorithmic thinking. Coding is optional depending on the project, but it can be a valuable skill to take into a career. Students could compute invariants for specific families of knots and contribute to the community's knot atlases as part of a thesis.
 
 ## Computation and visualization
-See my [Projects](/projects/) page for code and notebooks, including Legendrian contact homology computations and visualizations of harmonic polynomials on the complex plane.
+See my [Legendrian Links Code](/projects/) page for the program, with pictures and live pages of what it can compute, including Legendrian contact homology.
+
+## Harmonic Polynomials and their Actions on the Complex Plane
+
+Given two complex analytic polynomials p\[z\] and q\[z\], one can create harmonic polynomial h= p + Conjugate(q). It's interesting to note that these polynomials h do not respect the fundamental theorem of algebra, if p has degree n, and q has degree m, the number of zeros counting multiplicity does not need to add up to max(n,m) (see [Brooks-Lee](https://link.springer.com/content/pdf/10.1007/s40315-024-00572-1.pdf) for more info). During my undergraduate research, I worked on visualizing the behavior of such, and, adapted from previous workbooks plotting zeros, created a Wolfram Notebook that analyzes the behavior of a given harmonic polynomial on the complex plane. [Notebook](/assets/projects/Harmonic_Polynomial_Graphing_and_Transformations.nb)
+
+<p align="center">
+  <a href="/assets/images/projects/Harmonic%20Complex%20Polynomials/Sample_Image_Harmonic_Circles.pdf"><img src="/assets/images/projects/Harmonic%20Complex%20Polynomials/Sample_Image_Harmonic_Circles.png" width="600" alt="Notebook output for a harmonic polynomial: a polar grid of concentric circles and colored rays with the polynomial's zeros marked, and below it the image of those circles and rays under the harmonic map, a symmetric flower of loops."></a>
+</p>
+
+Here is a sample of a harmonic polynomial, its zeros plotted, and the image of concentric circles, and rays from the origin, under the harmonic map.

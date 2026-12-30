@@ -101,3 +101,22 @@ figcaption {
   border-top: 3px solid transparent;
   border-image: linear-gradient(90deg, $co-night, $co-space) 1;
 }
+
+/* Pictures on the Legendrian Links page: a white card, so that drawings and
+   screenshots with a white background stand out from the gray page */
+.project-figure {
+  display: block;
+  margin: 1.5em auto;
+
+  a { display: block; }
+
+  img {
+    height: auto;
+    padding: 0.5em;
+    border: 1px solid $border-color;
+    border-radius: 6px;
+    background: #fff;
+  }
+
+  a:hover img, a:focus img { border-color: $co-dust; }
+}
